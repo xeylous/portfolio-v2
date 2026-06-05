@@ -20,39 +20,53 @@ export default function Projects() {
     },
     {
       id: 2,
+      name: "Leaf IQ",
+      tags: "Nextjs / Python / Tailwind CSS / Google Gemini AI / FastAPI / TensorFlow",
+      description: "AI-powered plant disease detection platform that identifies 39 diseases across 14 crop species with instant treatment recommendations.",
+      url: "https://plant-disease-prediction-khaki.vercel.app"
+    },
+    {
+      id: 3,
       name: "Elevate BPM",
       tags: "BPM / Automation / Performance",
       description: "Business Process Management platform to streamline workflows. Features process automation, team collaboration, and performance tracking.",
       url: "https://elevate-v2.vercel.app/"
     },
     {
-      id: 3,
+      id: 4,
       name: "Testispace",
       tags: "Nextjs / Node.js / MongoDB",
       description: "TestiSpace is a futuristic, all-in-one SaaS platform for collecting and embedding video & text testimonials. Features a Space aesthetic, one-line embeddable widgets, and seamless media management. Built with Next.js 14, TypeScript, and MongoDB",
       url: "https://testispace.vercel.app/"
     },
     {
-     id: 4,
+     id: 5,
      name: "Telaiya Tourism",
      tags: "Tourism / React / Design",
      description: "Tourism website promoting Telaiya Dam. Showcases destinations and activities with a visually appealing responsive design.",
      url: "https://telaiya-tourism.vercel.app/"
    },
+    //  {
+    //   id: 5,
+    //   name: "EtherList",
+    //   tags: "React / Solidity / Metamask",
+    //   description: "Etherlist is a decentralized to-do app powered by Ethereum. Your tasks are securely stored on the blockchain, ensuring transparency and ownership. Connect your wallet, add tasks, and track your progress — all without a centralized server.",
+    //   url: "https://etherlist-five.vercel.app/"
+    // },
      {
-      id: 5,
+      id: 6,
       name: "EtherList",
       tags: "React / Solidity / Metamask",
       description: "Etherlist is a decentralized to-do app powered by Ethereum. Your tasks are securely stored on the blockchain, ensuring transparency and ownership. Connect your wallet, add tasks, and track your progress — all without a centralized server.",
       url: "https://etherlist-five.vercel.app/"
     },
-    {
-      id: 6,
-      name: "CrypTransfer",
-      tags: "Web3 / DeFi / Ethereum",
-      description: "Decentralized dApp for secure ERC-20 token and ETH transfers. Ensures trustless, transparent, and gas-optimized transactions.",
-      url: "https://cryp-transfer.vercel.app/"
-    }
+    // {
+    //   id: 6,
+    //   name: "CrypTransfer",
+    //   tags: "Web3 / DeFi / Ethereum",
+    //   description: "Decentralized dApp for secure ERC-20 token and ETH transfers. Ensures trustless, transparent, and gas-optimized transactions.",
+    //   url: "https://cryp-transfer.vercel.app/"
+    // }
    
   ];
 
