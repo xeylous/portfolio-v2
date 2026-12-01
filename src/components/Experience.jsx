@@ -11,23 +11,22 @@ export default function Experience() {
   
   const experiences = [
     {
-      role: "Agentic AI Research Intern",
-      company: "CodeApto",
-      period: "Aug 2025 - Jan 2026",
+      role: "Backend Developer",
+      company: "Catalyst Labs L.L.C-FZ ",
+      period: "Feb 2026 - Present",
       description: [
-        "Researching and developing agentic AI systems capable of autonomous reasoning and planning.",
-        "Explored multi-agent frameworks and LLM orchestration for real-world problem-solving.",
-        "Worked on integrating AI agents with external tools, APIs, and memory for task automation."
+        "Develop backend services and REST APIs for blockchain applications using Node.js, Express.js, Python and MongoDB, including on-chain data integration, third-party API integrations and internal automation tooling.",
+        "Design and implement secure authentication and authorization (JWT, refresh tokens, RBAC) for backend APIs, adding input validation, rate limiting and password hashing to protect endpoints across multiple blockchain applications.",
+        "Support operation of Canton Network validator nodes on GCP using Docker, Linux and Bash, handling deployments, network upgrades, health monitoring and automated backups."
       ]
     },
     {
-      role: "Software Developer Intern",
+      role: "Frontend Developer Intern",
       company: "CodeApto",
-      period: "Jul 2024 - Feb 2025",
+      period: "Jul 2024 - Jan 2025",
       description: [
-        "Developed full-stack applications using the MERN Stack.",
-        "Built and optimized scalable APIs and responsive frontends.",
-        "Collaborated in an agile team environment and improved backend performance."
+        "Built a responsive frontend for ElevateBPM using React 18 and Framer Motion, improving SEO and rendering performance through efficient rendering strategies.",
+        "Integrated backend REST APIs and implemented smooth cross-device animations, improving user engagement."
       ]
     }
   ];

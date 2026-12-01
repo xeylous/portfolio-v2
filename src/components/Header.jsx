@@ -43,9 +43,9 @@ export default function Header() {
           <div className="text-xl font-normal">Xeylous</div>
           <div className="text-sm font-normal flex items-center gap-6">
             <a 
-              href="https://resume.xeylous.xyz"
+              href="/resume"
               target="_blank"
-              rel="xeylous resume"
+              rel="noopener noreferrer"
               className="group relative flex items-center justify-center font-medium text-[var(--linear-grey)] transition-colors duration-300 ease-out hover:text-white"
             >
               Resume
