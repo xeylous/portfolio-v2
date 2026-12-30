@@ -102,7 +102,7 @@ export default function Header() {
                   Full Stack
                 </h1>
                 <h1 className="text-[2.5em] md:text-[3em] lg:text-[4em] font-black leading-[1.2] -tracking-[0.03em] lg:tracking-[2px] capitalize">
-                  Developer<span className="text-[var(--linear-grey)]">.</span>
+                  AI Engineer<span className="text-[var(--linear-grey)]">.</span>
                 </h1>
               </div>
             </div>
